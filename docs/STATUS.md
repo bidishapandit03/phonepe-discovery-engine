@@ -6,7 +6,7 @@ Last updated: 2026-12-31
 Phase 2 — AI-powered discovery engine
 
 ## Current sub-phase
-2.1 — Research source strategy (not started)
+2.0 — Repository and durable context setup (COMPLETED); next: 2.1 — Research source strategy
 
 ## Completed
 - Phase 1 product understanding and iOS product audit completed in conversation.
@@ -15,9 +15,10 @@ Phase 2 — AI-powered discovery engine
 - Phase 2.0.1 — Context recovery passed: a fresh OpenCode session recovered phase, objective, locked stack, guardrails, completed/pending work and next sub-phase from repository files; snapshot saved in `docs/CONTEXT_RECOVERY_REPORT.md`.
 - Documentation consistency cleanup completed: standardised project folder name `phonepe_discovery_engine` and prompt filename `prompts/classify_feedback_v1.md`; aligned `ROADMAP.md` with `OPENCODE_PROMPTS.md` (2.0–2.11 including 2.0.1); fixed stale status, `AGENTS.md` read-first count and `README.md` setup wording.
 - Isolated local Git repository initialised in `phonepe_discovery_engine/` on branch `main`; parent `/Users/bidishapandit/PM Resources` repository left untouched.
-- GitHub remote configured: `origin` = `https://github.com/bidishapandit03/phonepe-discovery-engine`; connectivity verified with `git ls-remote origin` (exit 0, empty remote).
+- GitHub connected: `origin` = `https://github.com/bidishapandit03/phonepe-discovery-engine`; `main` tracks `origin/main`.
 - Phase 2.0.5 — Pre-commit safety audit passed (no secrets, personal data, fabricated research records or unrelated files; report in `docs/session_reports/2.0.5-pre-commit-audit.md`).
-- Initial Git commit completed: `479ea34` — `chore: initialize PhonePe AI discovery engine` (26 files); recorded in `docs/session_reports/2.0.6-initial-commit.md`.
+- Initial commits created and pushed: `479ea34` (`chore: initialize PhonePe AI discovery engine`, 26 files) and `2a7279f` (`docs: record initial repository setup`); reports in `docs/session_reports/2.0.6-initial-commit.md` and `docs/session_reports/2.0.8-github-push.md`.
+- Phase 2.0 COMPLETED: repository scaffolding, Phase 2.0.1 context recovery, documentation cleanup, isolated Git repository, GitHub connection and initial pushes all verified.
 
 ## In progress
 - None.
@@ -26,7 +27,7 @@ Phase 2 — AI-powered discovery engine
 - Approve the research source strategy (2.1) before any collection starts.
 - Prepare collection templates and data dictionary updates (2.2).
 - Collect and curate permitted public feedback (2.3).
-- GitHub push pending: push `main` to `origin` when the user authorises it (no push performed yet).
+- Approve the final Phase 2.0 completion report and then proceed to 2.1 when instructed.
 
 ## Decisions / constraints
 - Free-tier-only; no paid API or subscription.
@@ -45,7 +46,7 @@ Phase 2 — AI-powered discovery engine
 - Parent `/Users/bidishapandit/PM Resources` remains an unrelated Git repo with no commits (avoid `git add` there to prevent embedding this project as a gitlink).
 
 ## Next action
-GitHub push: push commit `479ea34` (and the documentation commit recording it) to `origin` (`https://github.com/bidishapandit03/phonepe-discovery-engine`) once the user approves. After the push, run Prompt 2.1 from `docs/OPENCODE_PROMPTS.md` to create and approve `docs/SOURCE_STRATEGY.md` (Research Source Strategy). Do not build the application, write a scraper or collect records yet.
+Phase 2.1 — Research Source Strategy: run Prompt 2.1 from `docs/OPENCODE_PROMPTS.md` to create and approve `docs/SOURCE_STRATEGY.md`. Do not start collection, write a scraper, or build application code.
 
 ## Deployment URL
 Not deployed.
