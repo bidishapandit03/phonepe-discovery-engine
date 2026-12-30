@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+groq
+pandas
+pydantic
+python-dotenv
+python-multipart
+jinja2
+httpx
