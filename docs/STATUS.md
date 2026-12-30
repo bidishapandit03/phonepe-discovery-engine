@@ -16,7 +16,8 @@ Phase 2 — AI-powered discovery engine
 - Documentation consistency cleanup completed: standardised project folder name `phonepe_discovery_engine` and prompt filename `prompts/classify_feedback_v1.md`; aligned `ROADMAP.md` with `OPENCODE_PROMPTS.md` (2.0–2.11 including 2.0.1); fixed stale status, `AGENTS.md` read-first count and `README.md` setup wording.
 - Isolated local Git repository initialised in `phonepe_discovery_engine/` on branch `main`; parent `/Users/bidishapandit/PM Resources` repository left untouched.
 - GitHub remote configured: `origin` = `https://github.com/bidishapandit03/phonepe-discovery-engine`; connectivity verified with `git ls-remote origin` (exit 0, empty remote).
-- Phase 2.0.5 — Pre-commit safety audit passed (no secrets, personal data, fabricated research records or unrelated files; report in `docs/session_reports/2.0.5-pre-commit-audit.md`). Initial commit authorised by user; push not yet authorised.
+- Phase 2.0.5 — Pre-commit safety audit passed (no secrets, personal data, fabricated research records or unrelated files; report in `docs/session_reports/2.0.5-pre-commit-audit.md`).
+- Initial Git commit completed: `479ea34` — `chore: initialize PhonePe AI discovery engine` (26 files); recorded in `docs/session_reports/2.0.6-initial-commit.md`.
 
 ## In progress
 - None.
@@ -25,7 +26,7 @@ Phase 2 — AI-powered discovery engine
 - Approve the research source strategy (2.1) before any collection starts.
 - Prepare collection templates and data dictionary updates (2.2).
 - Collect and curate permitted public feedback (2.3).
-- Push the initial commit to GitHub when the user authorises it (no push yet).
+- GitHub push pending: push `main` to `origin` when the user authorises it (no push performed yet).
 
 ## Decisions / constraints
 - Free-tier-only; no paid API or subscription.
@@ -44,7 +45,7 @@ Phase 2 — AI-powered discovery engine
 - Parent `/Users/bidishapandit/PM Resources` remains an unrelated Git repo with no commits (avoid `git add` there to prevent embedding this project as a gitlink).
 
 ## Next action
-Run Prompt 2.1 from `docs/OPENCODE_PROMPTS.md` to create and approve `docs/SOURCE_STRATEGY.md` (Research Source Strategy). Do not build the application, write a scraper or collect records yet.
+GitHub push: push commit `479ea34` (and the documentation commit recording it) to `origin` (`https://github.com/bidishapandit03/phonepe-discovery-engine`) once the user approves. After the push, run Prompt 2.1 from `docs/OPENCODE_PROMPTS.md` to create and approve `docs/SOURCE_STRATEGY.md` (Research Source Strategy). Do not build the application, write a scraper or collect records yet.
 
 ## Deployment URL
 Not deployed.
